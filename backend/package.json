@@ -9,6 +9,8 @@
     "seed": "node src/seeders/seed.js",
     "clear-projects": "node clear-projects.js",
     "import-projects": "node src/seeders/import-projects.js",
+    "import-2026": "node import-2026.js",
+    "import-2026:dry": "node import-2026.js --dry-run",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
